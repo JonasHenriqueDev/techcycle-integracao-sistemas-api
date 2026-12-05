@@ -2,6 +2,14 @@
 
 API backend baseada em microserviços para o ecossistema TechCycle, desenvolvida com Spring Boot e arquitetura de microsserviços usando Spring Cloud.
 
+## Telas
+
+![Eureka com gateway e os quatro microsserviços registrados](docs/screenshots/techcycle-eureka.webp)
+*Eureka com gateway e os quatro microsserviços registrados*
+
+![Kafdrop mostrando o tópico de notificações no Kafka](docs/screenshots/techcycle-kafdrop.webp)
+*Kafdrop mostrando o tópico de notificações no Kafka*
+
 ## 📋 Sobre o Projeto
 
 Este repositório contém a implementação backend do TechCycle, uma plataforma de reciclagem de equipamentos eletrônicos. A arquitetura é baseada em microserviços independentes que se comunicam através de um API Gateway e utilizam Apache Kafka para mensageria assíncrona.
